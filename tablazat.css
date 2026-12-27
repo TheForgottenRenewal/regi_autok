@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: auto;
+}
+
+header {
+    color: rgb(4, 194, 105);
+}
+
+nav {
+    background-color: rgb(4, 194, 105);
+    display: grid;
+    grid-template-columns: 3fr 2fr 1fr;
+}
+table {
+    border-bottom: 1px solid rgb(206, 206, 206);
+    padding: 20px;
+}
+
+table th {
+    border-bottom: 2px solid black;
+}
+
+tr:nth-child(even) {
+  background-color: #dedede;
+}
+
+aside {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+aside img {
+    height: 200px;
+    width: 350px;
+    border: 1px solid grey;
+    padding: 5px;
+}
+
+footer {
+    color: rgb(4, 194, 105);
+    text-align: center;
+}
