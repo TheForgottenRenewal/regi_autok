@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: auto;
+}
+
+header {
+    color: rgb(4, 194, 105);
+}
+
+nav {
+    background-color: rgb(4, 194, 105);
+    display: grid;
+    grid-template-columns: 3fr 2fr 1fr;
+}
+
+.kartyak {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr
+                            h2
+                            img
+                            p;
+}
+
+.kartyak h2 {
+    border: 1px solid grey;
+    background-color: rgb(224, 224, 224);
+    color: rgb(4, 194, 105);
+    grid-area: h2;
+}
+
+.kartya {
+    border: 1px solid grey;
+    padding: 15px;
+    
+}
+
+.kartya img {
+    height: 80%;
+    width: 60%;
+    border: 1px solid grey;
+    padding: 5px;
+    grid-area: img;
+}
+
+.kartya p {
+    padding: 10px;
+    grid-area: p;
+}
+
+aside {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+aside img {
+    height: 200px;
+    width: 350px;
+    border: 1px solid grey;
+}
+
+footer {
+    color: rgb(4, 194, 105);
+    text-align: center;
+}
